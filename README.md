@@ -1,13 +1,13 @@
-<h1>
+<p>
   <picture>
     <source media="(max-width: 560px)" srcset="assets/hero/cover-compact.svg">
     <img src="assets/hero/cover.svg" alt="Himanshu Kandpal" width="960">
   </picture>
-</h1>
+</p>
 
-**Backend & AI engineer**
+## Backend & AI engineer
 
-I build Python APIs, background jobs, and AI applications. My current stack is **FastAPI, PostgreSQL, and Redis**. I use C and C++ to study Linux networking, I/O, and memory.
+I build Python APIs, background jobs, and AI applications. My current stack is **FastAPI, PostgreSQL, and Redis**. I study Linux networking and I/O through C and C++ projects, and I’m learning how distributed systems recover from failures.
 
 Open to software development, backend, and AI engineering roles.\
 [LinkedIn](https://www.linkedin.com/in/himasudo/) · [Selected projects](#selected-projects)
@@ -16,7 +16,7 @@ Open to software development, backend, and AI engineering roles.\
 
 ### [Loopn](https://github.com/himasudo/loopn)
 
-A self-hosted control plane for coding agents. It runs changes in isolated workspaces, verifies them independently before opening pull requests, and uses SQLite to resume after interruptions.
+A self-hosted control plane for coding agents. Agents work in isolated workspaces, and Loopn verifies their changes before opening pull requests. It records progress in SQLite so it can resume after an interruption.
 
 <p>
   <picture>

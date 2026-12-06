@@ -7,7 +7,7 @@
 
 ## Backend & AI engineer
 
-I build Python APIs, background jobs, and AI applications. My current stack is **FastAPI, PostgreSQL, and Redis**. I study Linux networking and I/O through C and C++ projects, and I’m learning how distributed systems recover from failures.
+I build Python backends for AI products. My work includes a retrieval-augmented support agent and a skills-gap scoring engine for career assessment. My current stack is **FastAPI, PostgreSQL, and Redis**.
 
 Open to software development, backend, and AI engineering roles.\
 [LinkedIn](https://www.linkedin.com/in/himasudo/) · [Selected projects](#selected-projects)
@@ -16,7 +16,7 @@ Open to software development, backend, and AI engineering roles.\
 
 ### [Loopn](https://github.com/himasudo/loopn)
 
-A self-hosted control plane for coding agents. Agents work in isolated workspaces, and Loopn verifies their changes before opening pull requests. It records progress in SQLite so it can resume after an interruption.
+A self-hosted control plane for Claude Code and Codex. Loopn verifies changes in a separate workspace before opening pull requests and can require hidden acceptance tests. It persists execution stages in SQLite and reconciles interrupted GitHub operations on restart.
 
 <p>
   <picture>
@@ -25,11 +25,11 @@ A self-hosted control plane for coding agents. Agents work in isolated workspace
   </picture>
 </p>
 
-[See a Claude Code pull request that passed CI](https://github.com/himasudo/loopn-demo/pull/2)
+[Merged Claude Code demo PR](https://github.com/himasudo/loopn-demo/pull/2)
 
 ### [kvstore](https://github.com/himasudo/kvstore)
 
-A concurrent C++23 key-value server for Linux with a RESP command interface and per-worker `epoll` loops. It syncs each mutation to a write-ahead log before updating memory and replying. On restart, it loads a snapshot and replays the log.
+A concurrent C++23 key-value server for Linux with a RESP command interface and per-worker `epoll` loops. It serializes mutations through a write-ahead log and calls `fsync` before updating memory and acknowledging each write. Recovery loads a snapshot and replays the log in mutation order.
 
 <p>
   <picture>
@@ -40,7 +40,7 @@ A concurrent C++23 key-value server for Linux with a RESP command interface and 
 
 ### [Memory Systems Lab](https://github.com/himasudo/memory-system-interactive)
 
-An interactive course that follows `hist[data[i]]++` through CPU execution, address translation, caches, and DRAM. The labs let you step through the example machine and see how its state changes.
+An interactive course that traces `hist[data[i]]++` through CPU execution, virtual address translation, caches, and DRAM. The simulations let you step through page-table walks, cache replacement, and cache coherence.
 
 <p>
   <picture>
@@ -54,7 +54,7 @@ An interactive course that follows `hist[data[i]]++` through CPU execution, addr
 ## Experience
 
 **Backend Consultant (contract), Northcorp Software · 2026**\
-Built a skills-gap analysis engine and contributed to the FastAPI and PostgreSQL backend for a career-assessment platform.
+Built a skills-gap engine that combines weighted scoring with a graph of job roles to assess how well a résumé matches a job description. Contributed to the platform’s FastAPI and PostgreSQL backend architecture.
 
 **Associate AI Engineer, Novagito AI · 2024–2025**\
-Built document retrieval for customer-support chat with Qdrant and hosted LLMs. Developed Django REST Framework APIs and ran background jobs with Celery and Redis.
+Built Qdrant-backed retrieval across PDF, XLSX, CSV, and text sources for a multichannel support agent. Developed messaging integrations and analytics APIs in Django REST Framework.
